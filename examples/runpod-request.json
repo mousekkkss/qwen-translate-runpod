@@ -1,0 +1,9 @@
+{
+  "input": {
+    "text": "这是一段需要翻译成自然英文的中文文本。",
+    "source_lang": "zh",
+    "target_lang": "en",
+    "max_tokens": 512,
+    "temperature": 0.1
+  }
+}

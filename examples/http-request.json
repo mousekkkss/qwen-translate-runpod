@@ -1,0 +1,6 @@
+{
+  "text": "Qwen3.6-35B-A3B 很适合做高质量翻译服务。",
+  "source_lang": "zh",
+  "target_lang": "en",
+  "instructions": "Use concise, natural product documentation style."
+}
